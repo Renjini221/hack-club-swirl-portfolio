@@ -1,8 +1,22 @@
-cleanest porfolio ever!
-<img width="1826" height="927" alt="image" src="https://github.com/user-attachments/assets/e2fc0bfe-71b0-41cb-a9aa-ca2dc9f95009" />
+# Swirl Portfolio
 
-This is made my me for swirl 
-Im good
+A static portfolio for Hack Club Swirl with hobbies, contact information, and a custom 404 page.
 
-check it out here: https://portfolio-swirl.vercel.app/
+## Features
 
+- Explore the hobbies page.
+- Use dedicated contact and error pages.
+
+## Technology
+
+HTML, CSS, and browser JavaScript.
+
+## Setup and usage
+
+From the repository root, run `python -m http.server 8000` and open `http://localhost:8000`.
+
+Navigate from the home page to hobbies or contact. The custom error page is available at `404.html`.
+
+## Preview
+
+[Open the demo](https://my-swirl-website.vercel.app)
